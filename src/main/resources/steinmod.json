@@ -1,0 +1,12 @@
+{
+  "id": "tickoptimizer",
+  "name": "TickOptimizer",
+  "version": "1.0.0",
+  "author": "Diogenes",
+  "description": "High-precision nanosecond 20 TPS client Timer & integrated server stabilization, task time-budgeting, and real-time TPS/MSPT/jitter diagnostics.",
+  "entry": "com.tickoptimizer.TickOptimizerMod",
+  "loader": "0.2.0",
+  "mixins": [
+    "tickoptimizer.mixins.json"
+  ]
+}
